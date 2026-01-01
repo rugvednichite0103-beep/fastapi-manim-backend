@@ -1,0 +1,26 @@
+# FastAPI & Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# LangChain & AI
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+langsmith>=0.0.77
+
+# Data Validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# AWS S3 (for video upload)
+boto3>=1.28.0
+
+# Manim (Animation Engine)
+manim>=0.18.0
+
+# Utilities
+uuid6>=2023.5.2
